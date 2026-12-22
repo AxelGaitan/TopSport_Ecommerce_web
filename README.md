@@ -1,14 +1,14 @@
 # TopSport | Sportswear storefront
 
-Independent portfolio project by Axel Gaitan. An interactive, responsive sportswear shopping experience using HTML, CSS, JavaScript and SVG.
+Independent portfolio project by Axel Gaitan. An interactive, responsive sportswear shopping experience using HTML, CSS and JavaScript.
 
 **Public demo:** intended for GitHub Pages; deployment and external availability have not yet been verified.
 
 ## Explore the demo
 
-Browse six fictional sports bra concepts, compare front and back illustrations, search by product, color or activity, filter by collection and support level, sort prices, select sizes and add items to the bag. Change quantities, remove items or refresh the page to verify local cart persistence. Place a demo order to clear the bag and display the confirmed subtotal.
+Browse six fictional sports bra concepts, search by product, color or activity, filter by collection and support level, sort prices, select sizes and add items to the bag. Change quantities, remove items or refresh the page to verify local cart persistence. Place a demo order to clear the bag and display the confirmed subtotal.
 
-All prices are illustrative USD values. Support and construction descriptions are design concepts, not verified garment performance. Product visuals are schematic illustrations, not photographs. No real orders, payment processing, contact details or server-side storage are involved in the public demo.
+All prices are illustrative USD values. Support and construction descriptions are design concepts, not verified garment performance. Product visuals are real reference photographs licensed through Pexels. Catalog names and performance specifications are fictional and do not identify the depicted brands or imply endorsement. No real orders, payment processing, contact details or server-side storage are involved in the public demo.
 
 ## Architecture
 
@@ -20,6 +20,8 @@ All prices are illustrative USD values. Support and construction descriptions ar
 For local development:
 
 ```sh
+python -m pip install pillow==11.3.0
+python prepare_photos.py
 python -m http.server 8000 --bind 127.0.0.1 --directory demo
 ```
 
@@ -28,7 +30,8 @@ Open http://127.0.0.1:8000.
 ## Verification and deployment
 
 ```sh
-python -m pip install playwright==1.51.0
+python -m pip install playwright==1.51.0 pillow==11.3.0
+python prepare_photos.py
 python -m playwright install chromium
 python test_demo.py
 ```
@@ -40,3 +43,7 @@ python test_demo.py
 ## Production boundaries
 
 A real shop would require authoritative pricing and inventory, validated server-side order creation, authenticated administration, payment-provider integration, data protection and operational monitoring. The portfolio demo deliberately does not pretend to provide these services.
+
+## Photography
+
+[Source manifest](photo-sources.json) and [credits](demo/photo-credits.html). The build downloads and validates licensed photographs, creates optimized JPEGs up to 1920 pixels, and serves them locally. No remote images are loaded by visitors. [Pexels license](https://www.pexels.com/legal-pages/license/).

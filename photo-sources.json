@@ -1,0 +1,44 @@
+[
+  {
+    "id": "hero",
+    "author": "Janaina Lourenço",
+    "source": "https://www.pexels.com/photo/variety-of-sports-bra-on-brown-wooden-clothes-hangers-9644058/",
+    "url": "https://images.pexels.com/photos/9644058/pexels-photo-9644058.jpeg?cs=srgb&dl=pexels-janaina-lourenco-111149623-9644058.jpg&fm=jpg"
+  },
+  {
+    "id": "pulse",
+    "author": "Andrea Piacquadio",
+    "source": "https://www.pexels.com/photo/woman-in-black-sports-bra-and-black-leggings-3775595/",
+    "url": "https://images.pexels.com/photos/3775595/pexels-photo-3775595.jpeg?cs=srgb&dl=pexels-olly-3775595.jpg&fm=jpg"
+  },
+  {
+    "id": "stride",
+    "author": "Roman Odintsov",
+    "source": "https://www.pexels.com/photo/woman-in-green-sports-bra-stretching-arms-upwards-6193555/",
+    "url": "https://images.pexels.com/photos/6193555/pexels-photo-6193555.jpeg?cs=srgb&dl=pexels-roman-odintsov-6193555.jpg&fm=jpg"
+  },
+  {
+    "id": "flow",
+    "author": "Sasha Kim",
+    "source": "https://www.pexels.com/photo/photograph-of-a-woman-wearing-a-pink-sports-bra-8483333/",
+    "url": "https://images.pexels.com/photos/8483333/pexels-photo-8483333.jpeg?cs=srgb&dl=pexels-sasha-kim-8483333.jpg&fm=jpg"
+  },
+  {
+    "id": "form",
+    "author": "Ketut Subiyanto",
+    "source": "https://www.pexels.com/photo/woman-in-white-sports-bra-and-white-leggings-with-legs-split-4998816/",
+    "url": "https://images.pexels.com/photos/4998816/pexels-photo-4998816.jpeg?cs=srgb&dl=pexels-ketut-subiyanto-4998816.jpg&fm=jpg"
+  },
+  {
+    "id": "pace",
+    "author": "Andrea Musto",
+    "source": "https://www.pexels.com/photo/athletic-woman-in-blue-sports-bra-posing-31245350/",
+    "url": "https://images.pexels.com/photos/31245350/pexels-photo-31245350.jpeg?cs=srgb&dl=pexels-andrea-musto-135941147-31245350.jpg&fm=jpg"
+  },
+  {
+    "id": "still",
+    "author": "Vitor Diniz",
+    "source": "https://www.pexels.com/photo/a-woman-in-purple-sports-bra-top-and-leggings-holding-a-black-ball-27433182/",
+    "url": "https://images.pexels.com/photos/27433182/pexels-photo-27433182.jpeg?cs=srgb&dl=pexels-imvitordiniz-27433182.jpg&fm=jpg"
+  }
+]
