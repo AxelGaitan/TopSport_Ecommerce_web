@@ -1,7 +1,7 @@
 name: TopSport validation and publication
 on:
   push:
-    branches: [main, feature/topsport-public-demo]
+    branches: [main, feature/topsport-public-demo, feature/sports-bra-collection]
   pull_request:
     branches: [main]
   workflow_dispatch:
