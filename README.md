@@ -6,9 +6,9 @@ Independent portfolio project by Axel Gaitan. An interactive, responsive sportsw
 
 ## Explore the demo
 
-Browse six fictional product concepts, search by product or color, filter by collection, sort prices, select sizes and add items to the bag. Change quantities, remove items or refresh the page to verify local cart persistence. Place a demo order to clear the bag and display the confirmed subtotal.
+Browse six fictional sports bra concepts, compare front and back illustrations, search by product, color or activity, filter by collection and support level, sort prices, select sizes and add items to the bag. Change quantities, remove items or refresh the page to verify local cart persistence. Place a demo order to clear the bag and display the confirmed subtotal.
 
-All prices are illustrative USD values. Product visuals are schematic illustrations, not photographs. No real orders, payment processing, contact details or server-side storage are involved in the public demo.
+All prices are illustrative USD values. Support and construction descriptions are design concepts, not verified garment performance. Product visuals are schematic illustrations, not photographs. No real orders, payment processing, contact details or server-side storage are involved in the public demo.
 
 ## Architecture
 
