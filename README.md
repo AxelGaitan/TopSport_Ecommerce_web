@@ -2,7 +2,7 @@
 
 Independent portfolio project by Axel Gaitan. An interactive, responsive sportswear shopping experience using HTML, CSS and JavaScript.
 
-**Public demo:** intended for GitHub Pages; deployment and external availability have not yet been verified.
+**[Live demo — TopSport](https://axelgaitan.github.io/TopSport_Ecommerce_web/)** · [Successful browser and image validation and deployment](https://github.com/AxelGaitan/TopSport_Ecommerce_web/actions/runs/50950679107).
 
 ## Explore the demo
 
