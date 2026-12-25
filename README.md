@@ -47,3 +47,7 @@ A real shop would require authoritative pricing and inventory, validated server-
 ## Photography
 
 [Source manifest](photo-sources.json) and [credits](demo/photo-credits.html). The build downloads and validates licensed photographs, creates optimized JPEGs up to 1920 pixels, and serves them locally. No remote images are loaded by visitors. [Pexels license](https://www.pexels.com/legal-pages/license/).
+
+## Selected work by Axel Gaitan
+
+[View the complete software portfolio: live demonstrations, source code, case studies and test evidence](https://github.com/AxelGaitan/business-analytics-dashboard/blob/main/docs/portfolio.md).
